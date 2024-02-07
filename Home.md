@@ -2,33 +2,33 @@
 
 Deadlines are stated local times (i.e., not necessarily AEST), and may be preceded by additional internal or external deadlines. `~` indicate unconfirmed deadlines based on past cycles. See the links for more information, and let me know of any additions to make or mistakes herein!
 
-<span style="color:red">Red</span>: call with this deadline is currently open
-
-| Event | Deadline*/Event date | Link |
-|----------|----------|----------|
-|   SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA   |
-|   AAT call for reserved time opens |  ~ Feb. 24, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) |
-|   CHARA 2024B proposal call open   |   ~ Feb. 29, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   |
-|   <span style="color:red">Extreme Solar Systems V late registration deadline</span>   |   Feb. 29, 2024   |   [Conference website](https://aas.org/meetings/exssV)   |
-|   LBT 2024B proposal call opens   |   ~ Mar. 1, 2024   |   TBA   |
-|   Keck \& Gemini 2024B proposal calls open   |   ~ Mar. 1, 2024   |   TBA   |
-|   Exoplanets V early bird registration |   Mar. 1, 2024   |   [Conference website](https://exoplanets5.org/)   |
-|   <span style="color:red">Subaru 2024B proposal deadline</span>   |   Mar. 5, 2024   |   [Proposals call](https://www.naoj.org/Observing/Proposals/call.html) 
-|   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) |
+| Event | Deadline*/Event date | Link | Call open? |
+|----------|----------|----------|:----------:|
+|   SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA   | |
+|   AAT call for reserved time opens |  ~ Feb. 24, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
+|   CHARA 2024B proposal call open   |   ~ Feb. 29, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   | |
+|   Extreme Solar Systems V late registration deadline   |   Feb. 29, 2024   |   [Conference website](https://aas.org/meetings/exssV)   | Y |
+|   LBT 2024B proposal call opens   |   ~ Mar. 1, 2024   |   TBA   | |
+|   Keck \& Gemini 2024B proposal calls open   |   ~ Mar. 1, 2024   |   TBA   | |
+|   Exoplanets V early bird registration |   Mar. 1, 2024   |   [Conference website](https://exoplanets5.org/)   | |
+|   Subaru 2024B proposal deadline  |   Mar. 5, 2024   |   [Proposals call](https://www.naoj.org/Observing/Proposals/call.html) | Y |
+|   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   Extreme Solar Systems V (Christchurch, NZ)   |   16 to 21 March 2024   |   TBA   |
-|   AAT call for shared time opens |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) |
-|   Keck \& Gemini 2024B proposal deadlines   |   ~ Mar. 31, 2024   |   TBA   |
-|   CHARA 2024B proposal deadline   |   ~ Mar. 31, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   |
-|   LBT 2024B proposal deadline   |   ~ Apr. 1 2024   |   TBA   |
-|   <span style="color:red">ARC LIEF 2025 hard internal deadline</span>   |   Apr. 2, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   |
-|   ARC LIEF 2025  applications close in RMS   |   Apr. 9, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   |
-|   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   |
-|   AAT call for shared time closes |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) |
-|   ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   TBA   |
-|   SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   TBA   |
-|   Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Conference website](https://exoplanets5.org/)   |
-|   ASA 2024   |   Jun. 24-28, 2024   |   TBA   |
-|   JWST Cycle 4 GO proposals due   |   Oct. 16, 2024   |   TBA   |
+|   AAT call for shared time opens |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
+|   Keck \& Gemini 2024B proposal deadlines   |   ~ Mar. 31, 2024   |   TBA   | |
+|   CHARA 2024B proposal deadline   |   ~ Mar. 31, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   | |
+|   LBT 2024B proposal deadline   |   ~ Apr. 1 2024   |   TBA   | |
+|   ARC LIEF 2025 hard internal deadline   |   Apr. 2, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   | Y |
+|   ARC LIEF 2025  applications close in RMS   |   Apr. 9, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   | |
+|   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | |
+|   AAT call for shared time closes |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
+|   ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   TBA   | |
+|   SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   TBA   | |
+|   Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Conference website](https://exoplanets5.org/)   | |
+|   ASA 2024   |   Jun. 24-28, 2024   |   TBA   | |
+|   JWST Cycle 4 GO proposals due   |   Oct. 16, 2024   |   TBA   | |
+
+*Last update Feb. 7, 2024*
 
 
 
