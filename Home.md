@@ -2,7 +2,7 @@
 
 Deadlines are stated local times (i.e., not necessarily AEST), and may be preceded by additional internal or external deadlines. `~` indicate unconfirmed deadlines based on past cycles. See the links for more information, and let me know of any additions to make or mistakes herein!
 
-| Event | Deadline*/Event date | Link | Call open? |
+| Event | Deadline/Event date | Link | Call open? |
 |----------|----------|----------|:----------:|
 |   SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA   | |
 |   AAT call for reserved time opens |  ~ Feb. 24, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
@@ -12,6 +12,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   Keck \& Gemini 2024B proposal calls open   |   ~ Mar. 1, 2024   |   TBA   | |
 |   Exoplanets V early bird registration |   Mar. 1, 2024   |   [Conference website](https://exoplanets5.org/)   | |
 |   Subaru 2024B proposal deadline  |   Mar. 5, 2024   |   [Proposals call](https://www.naoj.org/Observing/Proposals/call.html) | Y |
+|   2024 CHARA science meeting   |   Mar. 12-14, 2024   |   [Conference website](https://www.chara.gsu.edu/meetings/chara2024)   | |
 |   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   Extreme Solar Systems V (Christchurch, NZ)   |   16 to 21 March 2024   |   TBA   |
 |   AAT call for shared time opens |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
