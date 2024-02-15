@@ -2,7 +2,7 @@
 
 Deadlines are stated local times (i.e., not necessarily AEST), and may be preceded by additional internal or external deadlines. `~` indicate unconfirmed deadlines based on past cycles. See the links for more information, and let me know of any additions to make or mistakes herein!
 
-| Event | Deadline/Event date | Link | Call open? |
+| Event | Deadline/Event date | Link | Call/registration open? |
 |----------|----------|----------|:----------:|
 |   SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA   | |
 |   AAT call for reserved time opens |  ~ Feb. 24, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
@@ -11,11 +11,12 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   2024 Other Worlds Lab Exoplanet Summer Program registration deadline   |   Mar. 1, 2024   |   [Website](https://owl.ucsc.edu/summer/)   | Y |
 |   LBT 2024B proposal call opens   |   ~ Mar. 1, 2024   |   TBA   | |
 |   Keck \& Gemini 2024B proposal calls open   |   ~ Mar. 1, 2024   |   TBA   | |
-|   Exoplanets V early bird registration |   Mar. 1, 2024   |   [Website](https://exoplanets5.org/)   | |
+|   Exoplanets V early bird registration |   Mar. 1, 2024   |   [Website](https://exoplanets5.org/)   | Y |
 |   Subaru 2024B proposal deadline  |   Mar. 5, 2024   |   [Proposals call](https://www.naoj.org/Observing/Proposals/call.html) | Y |
 |   2024 CHARA science meeting   |   Mar. 12-14, 2024   |   [Website](https://www.chara.gsu.edu/meetings/chara2024)   | |
 |   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   Extreme Solar Systems V (Christchurch, NZ)   |   March 16 - 21 2024   |   TBA   |
+|   Travel support for 2024 Sagan Workshop deadline   |   March 21, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   AAT call for shared time opens |  ~ Mar. 22, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   Keck \& Gemini 2024B proposal deadlines   |   ~ Mar. 31, 2024   |   TBA   | |
 |   CHARA 2024B proposal deadline   |   ~ Mar. 31, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   | |
@@ -25,9 +26,10 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   AAT call for shared time closes |  ~ Apr. 14, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   TBA   | |
 |   SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   TBA   | |
-|   Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | |
+|   Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
 |   ASA 2024   |   Jun. 24-28, 2024   |   TBA   | |
-|   2024 Other Worlds Lab Exoplanet Summer Program  |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  |
+|   2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  Y |
+|   2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | |
 |   JWST Cycle 4 GO proposals due   |   Oct. 16, 2024   |   TBA   | |
 
