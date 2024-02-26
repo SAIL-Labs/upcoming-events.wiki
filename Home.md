@@ -15,6 +15,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   Subaru 2024B proposal deadline  |   Mar. 5, 2024   |   [Proposals call](https://www.naoj.org/Observing/Proposals/call.html) | Y |
 |   🌏 2024 CHARA science meeting   |   Mar. 12-14, 2024   |   [Website](https://www.chara.gsu.edu/meetings/chara2024)   | |
 |   Keck 2024B proposal deadline   |   Mar. 14, 2024   |   [Website](https://nexsci.caltech.edu/missions/KeckSolicitation/)   | |
+|   🌏 European AO Summer School 2024 application deadline   |   Mar. 15, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
 |   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   🌏 Extreme Solar Systems V (Christchurch, NZ)   |   March 16 - 21 2024   |   TBA   |
 |   ESO cycle 114 proposal deadline   |   March 21, 2024   |   [Website](https://www.eso.org/sci/publications/announcements/sciann17621.html)   | Y |
@@ -27,6 +28,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   ARC LIEF 2025  applications close in RMS   |   Apr. 9, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   | |
 |   AAT call for shared time closes |  ~ Apr. 14, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   TBA   | |
+|   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
 |   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   TBA   | |
 |   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
 |   🌏 ASA 2024   |   Jun. 24-28, 2024   |   TBA   | |
