@@ -4,7 +4,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call open? |
 |----------|----------|----------|:----------:|
-|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA   | |
+|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 registration opens  |   Feb. 2024   |   TBA; Program [here](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | |
 |   AAT call for reserved time opens |  ~ Feb. 24, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   CHARA 2024B proposal call open   |   ~ Feb. 29, 2024   |   TBA; policies [here](https://www.chara.gsu.edu/observers/applying-for-chara-time)   | |
 |   🌏 Extreme Solar Systems V late registration deadline   |   Feb. 29, 2024   |   [Website](https://aas.org/meetings/exssV)   | Y |
@@ -29,7 +29,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   AAT call for shared time closes |  ~ Apr. 14, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   TBA   | |
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
-|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   TBA   | |
+|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | |
 |   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
 |   🌏 ASA 2024   |   Jun. 24-28, 2024   |   TBA   | |
 |   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | |
