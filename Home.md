@@ -16,6 +16,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   🌏 2024 CHARA science meeting   |   Mar. 12-14, 2024   |   [Website](https://www.chara.gsu.edu/meetings/chara2024)   | |
 |   Keck 2024B proposal deadline   |   Mar. 14, 2024   |   [Website](https://nexsci.caltech.edu/missions/KeckSolicitation/)   | |
 |   🌏 European AO Summer School 2024 application deadline   |   Mar. 15, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
+|   🌏 12th VLTI School of Interferometry registration opens   |   Mar. 15, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | |
 |   AAT call for reserved time closes |  ~ Mar. 15, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   🌏 Extreme Solar Systems V (Christchurch, NZ)   |   March 16 - 21 2024   |   TBA   |
 |   ESO cycle 114 proposal deadline   |   March 21, 2024   |   [Website](https://www.eso.org/sci/publications/announcements/sciann17621.html)   | Y |
@@ -36,6 +37,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  Y |
 |   🌏 2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | |
+|   🌏 12th VLTI School of Interferometry (Provence, France)   |   Sept. 22-28, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | |
 |   JWST Cycle 4 GO proposals due   |   Oct. 16, 2024   |   TBA   | |
 
 
