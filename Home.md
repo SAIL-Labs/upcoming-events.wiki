@@ -25,7 +25,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
 |   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
-|   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | |
+|   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | Y |
 |   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | |
 |   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  Y |
 |   🌏 2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
