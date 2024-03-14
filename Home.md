@@ -21,7 +21,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   AAT call for shared time closes (?) |  ~ Apr. 14, 2024| TBA; policies [here](https://astronomyaustralia.org.au/wp-content/uploads/2022/08/2022-08-08-AAT-Time-Allocation-Policies-New-Agreement-2022_v1.pdf) | |
 |   🌏 ASA 2024 abstract submission deadline  |   Apr. 19, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/abstract-submission/)   | |
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   [Website](https://exoplanets.nasa.gov/exep/exopag/exopag30/exopag30-overview/)   | |
-|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 early registration deadline  |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | |
+|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 early registration deadline  |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
 |   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
