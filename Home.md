@@ -4,15 +4,13 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call open? |
 |----------|----------|----------|:----------:|
-|   ESO cycle 114 proposal deadline   |   March 21, 2024   |   [Website](https://www.eso.org/sci/publications/announcements/sciann17621.html)   | Y |
-|   Travel support for 2024 Sagan Workshop deadline   |   March 21, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   Deadline: Gemini 2024B proposals   |   Mar. 31, 2024   |   [Website](https://www.gemini.edu/observing/phase-i/standard-semester-program/2024b-call-proposals)   | Y |
 |   Deadline: CHARA 2024B proposals    |   Apr. 1, 2024   |   [Website](https://www.chara.gsu.edu/observers/applying-for-chara-time)   | Y |
-|   Deadline: LBT 2024B proposals    |   Apr. 1, 2024   |   [Website](https://www.as.arizona.edu/telescope-proposals)   | |
+|   Deadline: LBT 2024B proposals    |   Apr. 1, 2024   |   [Website](https://www.as.arizona.edu/telescope-proposals)   | Y |
 |   ARC LIEF 2025 hard internal deadline   |   Apr. 2, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   | Y |
 |   ARC LIEF 2025  applications close in RMS   |   Apr. 9, 2024   |   [ARC LE25](https://www.grants.gov.au/Go/Show?GoUuid=e69fad07-6a8f-4115-8c23-bb32311bc24a)   | |
 |   Deadline: AAT 2024B call for reserved time proposals   |   Apr. 12, 2024   |   [Website](https://aat.anu.edu.au/science/observing/apply-for-observing-time) | Y | 
-|   🌏 Deadline: ASA 2024 abstract submission   |   Apr. 19, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/abstract-submission/)   | |
+|   🌏 Deadline: ASA 2024 abstract submission   |   Apr. 19, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/abstract-submission/)   | Y |
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   [Website](https://exoplanets.nasa.gov/exep/exopag/exopag30/exopag30-overview/)   | |
 |   🌏 Deadline: SPIE Astro. Telescopes + Instrumentation 2024 early registration   |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
@@ -24,7 +22,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   🌏 2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | |
 |   🌏 12th VLTI School of Interferometry (Provence, France)   |   Sept. 22-28, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | |
-|   Deadline: JWST Cycle 4 GO proposals    |   Oct. 16, 2024   |   TBA   | |
+|   JWST Cycle 4 GO proposal deadline    |   Oct. 16, 2024   |   TBA   | |
 
 
 *Last update Feb. 7, 2024*
