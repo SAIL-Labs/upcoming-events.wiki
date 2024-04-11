@@ -9,6 +9,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   [Website](https://exoplanets.nasa.gov/exep/exopag/exopag30/exopag30-overview/)   | |
 |   🌏 Deadline: SPIE Astro. Telescopes + Instrumentation 2024 early registration   |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
+|   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  
 |   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
 |   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | Y |
