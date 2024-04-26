@@ -4,9 +4,8 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call open? |
 |----------|----------|----------|:----------:|
-|   Deadline: AAT 2024B call for reserved time proposals   |   Apr. 12, 2024   |   [Website](https://aat.anu.edu.au/science/observing/apply-for-observing-time) | Y | 
-|   🌏 Deadline: ASA 2024 abstract submission   |   Apr. 19, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/abstract-submission/)   | Y |
 |   🌏 ExoPAG 30 (Providence, RI, USA)   |   May 5, 2024   |   [Website](https://exoplanets.nasa.gov/exep/exopag/exopag30/exopag30-overview/)   | |
+|   Deadline: AAT shared time proposals   |   May 10, 2024   |   [Website](https://aat.anu.edu.au/science/observing/apply-for-observing-time)   | Y |
 |   🌏 Deadline: SPIE Astro. Telescopes + Instrumentation 2024 early registration   |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | Y |
 |   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
 |   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  
