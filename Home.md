@@ -4,16 +4,15 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call open? |
 |----------|----------|----------|:----------:|
-|   Deadline: AAT shared time proposals   |   May 10, 2024   |   [Website](https://aat.anu.edu.au/science/observing/apply-for-observing-time)   | Y |
 |   🌏 Deadline: 12th Very Large Telescope Interferometer school pre-registration   |   May 31, 2024   |   [Website](https://spie.org/AS24/registration?) | Y
 |   🌏 Deadline: SPIE Astro. Telescopes + Instrumentation 2024 early registration   |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | Y |
-|   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | Y |
-|   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  
+|   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   |  |
+|   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  [Website](https://www.icrar.org/conferences/asa2024/hwsa/) |
 |   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | Y |
-|   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Y |
-|   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | Y |
-|   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | |
-|   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  Y |
+|   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | (Late bird 16 June) |
+|   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | (Early bird 31 May) |
+|   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | (Regular 30 June) |
+|   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |   |
 |   🌏 2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Y |
 |   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | |
 |   🌏 12th VLTI School of Interferometry (Provence, France)   |   Sept. 22-28, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | |
