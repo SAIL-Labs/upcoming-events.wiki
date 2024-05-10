@@ -1,6 +1,10 @@
 # Upcoming events
 
-Deadlines are stated local times (i.e., not necessarily AEST), and may be preceded by additional internal or external deadlines. `~` indicate unconfirmed deadlines based on past cycles. This is maintained on a best effort basis-- please use the links to confirm information, and let me (Eckhart) know of any additions to make or mistakes herein!
+Deadlines are stated local times (i.e., not necessarily AEST), and may be preceded by additional internal or external deadlines. This is maintained on a best effort basis-- please use the links to confirm information, and let me (Eckhart) know of any additions to make or mistakes herein!
+
+🌏: conference-related
+
+`~`: unconfirmed deadlines based on past cycles. 
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
