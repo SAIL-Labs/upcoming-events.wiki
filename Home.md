@@ -8,11 +8,11 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
-|   🌏 Deadline: Registration for Harley Wood Winter School of Astronomy (Sydney)  |   May 25, 2024   |  [Website](https://www.icrar.org/conferences/asa2024/hwsa/) | May 25
+|   🌏 Deadline: Virtual registration for Harley Wood Winter School of Astronomy (Sydney)  |   May 25, 2024   |  [Website](https://www.icrar.org/conferences/asa2024/hwsa/) | May 27
 |   🌏 Deadline: Registration for European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://url.au.m.mimecastprotect.com/s/dk4XCL7EwMfNmlqZliPlTxF?domain=forms.gle)   |  May 27 |
 |   🌏 Deadline: 12th Very Large Telescope Interferometer school pre-registration   |   May 31, 2024   |   [Website](https://spie.org/AS24/registration?) | May 31
 |   🌏 Deadline: SPIE Astro. Telescopes + Instrumentation 2024 early registration   |   May 31, 2024   |   Register [here](https://spie.org/AS24/registration?redir=conferences-and-exhibitions%2fastronomical-telescopes-and-instrumentation#_=_)   | May 31 |
-|   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   |  Y |
+|   🌏 European AO Summer School 2024   |   Jun. 3-7, 2024   |   [Website](https://sites.google.com/view/europeanaosummerschool/home)   | May 27, 2024 (virtual) |
 |   Deadline: LCO proposals, 2024B   |   June 11, 2024   |   [Website](https://lco.global/news/call-for-proposals-2024b/)   | June 11 |
 |   🌏 Deadline: ESO-SKA conference abstracts   |   June 15, 2024   |   [Website](https://www.eso-ska2024.org/)   | June 15 |
 |   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  [Website](https://www.icrar.org/conferences/asa2024/hwsa/) | May 25
