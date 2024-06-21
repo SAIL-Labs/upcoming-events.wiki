@@ -8,10 +8,6 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
-|   🌏 Deadline: ESO-SKA conference abstracts   |   June 15, 2024   |   [Website](https://www.eso-ska2024.org/)   | June 15 |
-|   🌏 Harley Wood Winter School of Astronomy (Sydney)  |   Jun. 15-16, 2024   |  [Website](https://www.icrar.org/conferences/asa2024/hwsa/) | (Past)
-|   🌏 SPIE Astro. Telescopes + Instrumentation 2024 (Yokohama, Japan)  |   Jun. 16-21, 2024   |   [Website](https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation#_=_)   | (Early registration is past) |
-|   🌏 Exoplanets V (Leiden, Netherlands) |   Jun. 16-21, 2024   |   [Website](https://exoplanets5.org/)   | Late bird: 16 June |
 |   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | (Early registration is past) |
 |   Deadline: Registration for AAT 50th Anniversary Symposium (Siding Spring)   |   June 30, 2024   |   [Website](https://www.mso.anu.edu.au/aat50/)   | June 30 |
 |   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | Regular: 30 June |
