@@ -8,7 +8,6 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
-|   🌏 ASA 2024 (online)   |   Jun. 24-28, 2024   |   [Website](https://www.icrar.org/conferences/asa2024/)   | (Early registration is past) |
 |   Deadline: Registration for AAT 50th Anniversary Symposium (Siding Spring)   |   June 30, 2024   |   [Website](https://www.mso.anu.edu.au/aat50/)   | June 30 |
 |   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | Regular: 30 June |
 |   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  (Past) |
