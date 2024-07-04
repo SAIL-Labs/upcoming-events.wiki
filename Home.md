@@ -8,15 +8,13 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
-|   Deadline: Registration for AAT 50th Anniversary Symposium (Siding Spring)   |   June 30, 2024   |   [Website](https://www.mso.anu.edu.au/aat50/)   | June 30 |
-|   🌏 European Astronomical Society 2024   |   July 1-5, 2024   |   [Website](https://eas.unige.ch/EAS2024/index.jsp)   | Regular: 30 June |
 |   🌏 2024 Other Worlds Lab Exoplanet Summer Program (Santa Cruz, CA, USA) |   July 8 - 26, 2024   |   [Website](https://owl.ucsc.edu/summer/)   |  (Past) |
 |   🌏 2024 Sagan Workshop (Pasadena, CA, USA)   |   July 22 - 26, 2024   |   [Website](https://nexsci.caltech.edu/workshop/2024/)   | Up until conference, apparently |
 |   JWST Cycle 4 GO proposal call opens   |   Aug. 1, 2024   |   TBA; calendar [here](https://www.stsci.edu/jwst/science-planning/calls-for-proposals-and-policy)   | Oct. 16 |
 |   🌏 12th VLTI School of Interferometry (Provence, France)   |   Sept. 22-28, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | (Past) |
-|   AAT 50th Anniversary Symposium (Siding Spring)   |   Oct. 2-4, 2024   |   [Website](https://www.mso.anu.edu.au/aat50/)   | (30 June) |
+|   AAT 50th Anniversary Symposium (Siding Spring)   |   Oct. 2-4, 2024   |   [Website](https://www.mso.anu.edu.au/aat50/)   | (Past) |
 |   JWST Cycle 4 GO proposal deadline    |   Oct. 16, 2024   |   TBA   | Oct. 16 |
-|   🌏 ESO-SKA   |   Dec. 9-13, 2024   |   [Website](https://www.eso-ska2024.org/)   | June 15 |
+|   🌏 ESO-SKA   |   Dec. 9-13, 2024   |   [Website](https://www.eso-ska2024.org/)   | (Past) |
 
 
 
