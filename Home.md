@@ -8,7 +8,6 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 
 | Event | Deadline/Event date | Link | Call deadline |
 |----------|----------|----------|:----------:|
-|   Call for Gemini 2025A proposals   |   Aug. 29, 2024   |   [Website](https://noirlab.edu/science/news/announcements/sci24047)   | Late Sept. / early Oct. |
 |   DEADLINE for Subaru 2025A normal/intensive proposals   |   Sept. 4, 2024   |   [Website](https://subarutelescope.org/Observing/Proposals/call.html)   | Sept. 4 |
 |   JWST workshop: Cycle 4 Preparation (USYD)   |   Sept. 4-5, 2024   |   [Registration](https://forms.office.com/pages/responsepage.aspx?id=eXV_35w-fkq4REICgPU4WXDPPMd8nDVCgB5hF2bSUm1URVM5RUI4NTNKQkdKT0IyNjMzWkc0TlVBVy4u&origin=lprLink)   | Aug. 2 |
 |   DEADLINE for Keck 2025A proposals   |   Sept. 12, 2024   |   [Website](https://nexsci.caltech.edu/missions/KeckSolicitation/gen-info.shtml)   | Sept. 12 |
