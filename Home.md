@@ -11,6 +11,7 @@ Deadlines are stated local times (i.e., not necessarily AEST), and may be preced
 |   DEADLINE for Keck 2025A proposals   |   Sept. 12, 2024   |   [Website](https://nexsci.caltech.edu/missions/KeckSolicitation/gen-info.shtml)   | Sept. 12 |
 |   🌏 12th VLTI School of Interferometry (Provence, France)   |   Sept. 22-28, 2024   |   [Website](https://vltischool2024.sciencesconf.org/)   | (Past) |
 |   DEADLINE for ESO period 115 (Apr.-Sept. 2025) proposals   |   Sept. 26, 2024   |   [Website](https://www.eso.org/sci/observing/phase1/p115/proposalsopen.html)   | Sept. 26 |
+|   DEADLINE for AAT 2025A proposals   |   Sept. 27, 2024   |   [Website](https://aat.anu.edu.au/science/observing/apply-for-observing-time)  | Sept. 27, 2024 |
 |   🌏 Wavefront Sensing in the VLT/ELT Era VIII (Durham, U.K.)   |   Sept. 23-25, 2024   |   [Website](https://wfs2024.sciencesconf.org/) | Abstracts July 24; Registration Aug. 31, 2024 |
 |   DEADLINE for Gemini 2025A proposals   |   ~Oct. 1, 2024 (depends on participant country)   |   [Website](https://www.gemini.edu/observing/phase-i/standard-semester-program/2025a-call-proposals)   |  ~Oct. 1, 2024 (depends on participant country)  |
 |   DEADLINE for CHARA/NOIRLab 2025A proposals   |   Sept. 30, 2024   |   [Website](https://noirlab.edu/science/observing-noirlab/proposals/call-for-proposals/2025A) & see P. Tuthill   | Sept. 30, 2024 |
